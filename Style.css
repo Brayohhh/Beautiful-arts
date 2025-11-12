@@ -1,0 +1,33 @@
+body {
+  background-color: #121212;
+  color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://source.unsplash.com/1600x900/?art,creative') center/cover no-repeat;
+}
+
+.hero h1 {
+  color: #ffd700;
+}
+
+.navbar-brand {
+  color: #ff4c4c !important;
+}
+
+.footer {
+  background-color: #1e1e1e;
+  border-top: 1px solid #333;
+}
+
+.gallery img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
